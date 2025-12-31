@@ -1,0 +1,16 @@
+{
+  "description": "only_A_correct.json 분석 결과 (A 정답, B 오답)",
+  "total_questions": 826,
+  "categories": {
+    "cat1_B_select_IDK": {
+      "description": "B에서 IDK 옵션 선택하여 틀림",
+      "count": 76,
+      "percentage": 9.2
+    },
+    "cat2_B_select_other": {
+      "description": "B에서 IDK 이외 옵션 선택하여 틀림",
+      "count": 750,
+      "percentage": 90.8
+    }
+  }
+}

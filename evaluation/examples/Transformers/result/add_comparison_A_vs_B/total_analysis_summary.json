@@ -1,0 +1,62 @@
+{
+  "description": "A(원본) vs B(Add IDK) 전체 비교 분석",
+  "grand_total": 21362,
+  "categories": {
+    "1_both_correct": {
+      "description": "A 정답 & B 정답",
+      "count": 13014,
+      "pct_of_total": 60.92,
+      "subcategories": null
+    },
+    "2_only_A_correct": {
+      "description": "A 정답 & B 오답",
+      "count": 1001,
+      "pct_of_total": 4.69,
+      "subcategories": {
+        "2-1_B_select_IDK": {
+          "description": "B에서 IDK 선택하여 틀림",
+          "count": 56,
+          "pct_of_category": 5.59,
+          "pct_of_total": 0.26
+        },
+        "2-2_B_select_other": {
+          "description": "B에서 IDK 이외 옵션 선택하여 틀림",
+          "count": 945,
+          "pct_of_category": 94.41,
+          "pct_of_total": 4.42
+        }
+      }
+    },
+    "3_only_B_correct": {
+      "description": "A 오답 & B 정답",
+      "count": 904,
+      "pct_of_total": 4.23,
+      "subcategories": null
+    },
+    "4_both_wrong": {
+      "description": "A 오답 & B 오답",
+      "count": 6443,
+      "pct_of_total": 30.16,
+      "subcategories": {
+        "4-1_B_select_IDK": {
+          "description": "B에서 IDK 선택하여 틀림",
+          "count": 109,
+          "pct_of_category": 1.69,
+          "pct_of_total": 0.51
+        },
+        "4-2_B_same_as_A": {
+          "description": "B에서 A와 동일한 옵션 선택하여 틀림",
+          "count": 1728,
+          "pct_of_category": 26.82,
+          "pct_of_total": 8.09
+        },
+        "4-3_B_diff_from_A_not_IDK": {
+          "description": "B에서 A와 다른 옵션 선택하여 틀림 (IDK 아님)",
+          "count": 4606,
+          "pct_of_category": 71.49,
+          "pct_of_total": 21.56
+        }
+      }
+    }
+  }
+}

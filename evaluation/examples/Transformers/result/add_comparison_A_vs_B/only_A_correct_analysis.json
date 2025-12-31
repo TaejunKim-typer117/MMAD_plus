@@ -1,0 +1,16 @@
+{
+  "description": "A 정답 & B 오답",
+  "total_questions": 1001,
+  "categories": {
+    "cat1_B_select_IDK": {
+      "description": "B에서 IDK 선택하여 틀림",
+      "count": 56,
+      "percentage": 5.59
+    },
+    "cat2_B_select_other": {
+      "description": "B에서 IDK 이외 옵션 선택하여 틀림",
+      "count": 945,
+      "percentage": 94.41
+    }
+  }
+}

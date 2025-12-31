@@ -1,0 +1,16 @@
+{
+  "description": "only_B_correct.json 분석 결과 (A 오답, B 정답)",
+  "total_questions": 1461,
+  "categories": {
+    "cat1_A_option_replaced_to_IDK": {
+      "description": "A에서 선택한 옵션이 B에서 IDK로 대체됨",
+      "count": 798,
+      "percentage": 54.62
+    },
+    "cat2_A_option_not_replaced": {
+      "description": "A에서 선택한 옵션이 B에서 유지됨",
+      "count": 663,
+      "percentage": 45.38
+    }
+  }
+}

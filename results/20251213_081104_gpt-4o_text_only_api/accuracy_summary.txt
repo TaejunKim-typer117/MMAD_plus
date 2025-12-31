@@ -1,0 +1,18 @@
+=== Final Results ===
+Provider: azure
+Model: gpt-4o
+Total Input Tokens: 7,879,190
+Total Output Tokens: 211,317
+Estimated Cost: $0.0000
+
+Anomaly Detection: 11.22% (931/8297)
+Defect Analysis: 78.61% (3759/4782)
+Defect Classification: 25.49% (1195/4688)
+Defect Description: 57.11% (2690/4710)
+Defect Localization: 31.75% (1549/4878)
+Object Analysis: 63.98% (1973/3084)
+Object Classification: 29.98% (946/3155)
+Object Details: 53.14% (1607/3024)
+Object Structure: 63.01% (1923/3052)
+
+Overall: 41.78% (16573/39670)

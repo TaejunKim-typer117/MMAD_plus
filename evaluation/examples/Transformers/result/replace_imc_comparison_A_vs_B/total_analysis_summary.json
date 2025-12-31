@@ -1,0 +1,87 @@
+{
+  "description": "A(원본) vs B(Replace IMC) 전체 비교 분석",
+  "grand_total": 21362,
+  "categories": {
+    "1_both_correct": {
+      "description": "A 정답 & B 정답",
+      "count": 13104,
+      "pct_of_total": 61.34,
+      "subcategories": null
+    },
+    "2_only_A_correct": {
+      "description": "A 정답 & B 오답",
+      "count": 911,
+      "pct_of_total": 4.26,
+      "subcategories": {
+        "2-1_B_select_IMC": {
+          "description": "B에서 IMC 선택하여 틀림",
+          "count": 35,
+          "pct_of_category": 3.84,
+          "pct_of_total": 0.16
+        },
+        "2-2_B_select_other": {
+          "description": "B에서 IMC 이외 옵션 선택하여 틀림",
+          "count": 876,
+          "pct_of_category": 96.16,
+          "pct_of_total": 4.1
+        }
+      }
+    },
+    "3_only_B_correct": {
+      "description": "A 오답 & B 정답",
+      "count": 1509,
+      "pct_of_total": 7.06,
+      "subcategories": {
+        "3-1_A_option_replaced_to_IMC": {
+          "description": "A 선택 옵션이 IMC로 대체됨",
+          "count": 818,
+          "pct_of_category": 54.21,
+          "pct_of_total": 3.83
+        },
+        "3-2_A_option_not_replaced": {
+          "description": "A 선택 옵션이 유지됨",
+          "count": 691,
+          "pct_of_category": 45.79,
+          "pct_of_total": 3.23
+        }
+      }
+    },
+    "4_both_wrong": {
+      "description": "A 오답 & B 오답",
+      "count": 5838,
+      "pct_of_total": 27.33,
+      "subcategories": {
+        "4-1a_A_option_to_IMC_B_select_IMC": {
+          "description": "A 옵션→IMC 대체 & B에서 IMC 선택",
+          "count": 49,
+          "pct_of_category": 0.84,
+          "pct_of_total": 0.23
+        },
+        "4-1b_A_option_to_IMC_B_select_other": {
+          "description": "A 옵션→IMC 대체 & B에서 다른 옵션 선택",
+          "count": 759,
+          "pct_of_category": 13.0,
+          "pct_of_total": 3.55
+        },
+        "4-2_A_option_kept_same_selection": {
+          "description": "A 옵션 유지 & B에서 동일 옵션 선택",
+          "count": 1582,
+          "pct_of_category": 27.1,
+          "pct_of_total": 7.41
+        },
+        "4-3a_A_option_kept_B_select_IMC": {
+          "description": "A 옵션 유지 & B에서 IMC 선택",
+          "count": 26,
+          "pct_of_category": 0.45,
+          "pct_of_total": 0.12
+        },
+        "4-3b_A_option_kept_B_select_other": {
+          "description": "A 옵션 유지 & B에서 다른 옵션 선택 (IMC 아님)",
+          "count": 3422,
+          "pct_of_category": 58.62,
+          "pct_of_total": 16.02
+        }
+      }
+    }
+  }
+}

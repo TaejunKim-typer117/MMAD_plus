@@ -1,0 +1,31 @@
+{
+  "description": "both_wrong.json 분석 결과 (A, B 모두 틀린 문항)",
+  "total_questions": 5886,
+  "categories": {
+    "cat1a_A_option_replaced_to_IDK_select_IDK": {
+      "description": "A 선택 옵션이 IDK로 대체됨 & B에서 IDK 선택",
+      "count": 105,
+      "percentage": 1.78
+    },
+    "cat1b_A_option_replaced_to_IDK_select_other": {
+      "description": "A 선택 옵션이 IDK로 대체됨 & B에서 다른 옵션 선택",
+      "count": 723,
+      "percentage": 12.28
+    },
+    "cat2_A_option_kept_same_selection": {
+      "description": "A의 선택 옵션이 B에 유지됨 & B에서 동일 옵션 선택하여 틀림",
+      "count": 4792,
+      "percentage": 81.41
+    },
+    "cat3a_A_option_kept_diff_selection_IDK": {
+      "description": "A의 선택 옵션이 B에 유지됨 & B에서 IDK 옵션 선택하여 틀림",
+      "count": 80,
+      "percentage": 1.36
+    },
+    "cat3b_A_option_kept_diff_selection_other": {
+      "description": "A의 선택 옵션이 B에 유지됨 & B에서 다른 옵션(IDK 아님) 선택하여 틀림",
+      "count": 186,
+      "percentage": 3.16
+    }
+  }
+}

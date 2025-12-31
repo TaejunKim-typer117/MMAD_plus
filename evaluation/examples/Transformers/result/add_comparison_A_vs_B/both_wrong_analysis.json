@@ -1,0 +1,21 @@
+{
+  "description": "A 오답 & B 오답",
+  "total_questions": 6443,
+  "categories": {
+    "cat1_B_select_IDK": {
+      "description": "B에서 IDK 선택하여 틀림",
+      "count": 109,
+      "percentage": 1.69
+    },
+    "cat2_B_same_as_A": {
+      "description": "B에서 A와 동일한 옵션 선택하여 틀림",
+      "count": 1728,
+      "percentage": 26.82
+    },
+    "cat3_B_diff_from_A_not_IDK": {
+      "description": "B에서 A와 다른 옵션 선택하여 틀림 (IDK 아님)",
+      "count": 4606,
+      "percentage": 71.49
+    }
+  }
+}

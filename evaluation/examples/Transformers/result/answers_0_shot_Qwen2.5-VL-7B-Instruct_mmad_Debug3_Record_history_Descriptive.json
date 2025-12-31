@@ -1,0 +1,704 @@
+[
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Discoloration\nB. Dimensional issue\nC. Physical defect\nD. Logical anomaly\n",
+            "options": {
+                "A": "Discoloration",
+                "B": "Dimensional issue",
+                "C": "Physical defect",
+                "D": "Logical anomaly"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "D",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Bottom right region\nB. Top right region\nC. Top left corner\nD. Bottom left corner\n",
+            "options": {
+                "A": "Bottom right region",
+                "B": "Top right region",
+                "C": "Top left corner",
+                "D": "Bottom left corner"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Presence of an extra item\nB. Absence of an expected item\nC. Misalignment of components\nD. Discoloration of material\n",
+            "options": {
+                "A": "Presence of an extra item",
+                "B": "Absence of an expected item",
+                "C": "Misalignment of components",
+                "D": "Discoloration of material"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Aesthetic impairment\nB. Reduced functionality\nC. Decreased durability\nD. Increased weight\n",
+            "options": {
+                "A": "Aesthetic impairment",
+                "B": "Reduced functionality",
+                "C": "Decreased durability",
+                "D": "Increased weight"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: What kind of product is in the image? \nA. Woven fabric.\nB. Ceramic tile.\nC. Plastic sheet.\nD. Wooden plank.\n",
+            "options": {
+                "A": "Woven fabric.",
+                "B": "Ceramic tile.",
+                "C": "Plastic sheet.",
+                "D": "Wooden plank."
+            }
+        },
+        "question_type": "Object Classification",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: Where is the fabric likely located? \nA. In an art gallery.\nB. In a clothing store.\nC. In an office setting.\nD. At a construction site.\n",
+            "options": {
+                "A": "In an art gallery.",
+                "B": "In a clothing store.",
+                "C": "In an office setting.",
+                "D": "At a construction site."
+            }
+        },
+        "question_type": "Object Structure",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: What is the appearance of the fabric\u2019s weave pattern? \nA. Vertical and irregular.\nB. Haphazard and loose.\nC. Diagonal and consistent.\nD. Horizontal and sparse.\n",
+            "options": {
+                "A": "Vertical and irregular.",
+                "B": "Haphazard and loose.",
+                "C": "Diagonal and consistent.",
+                "D": "Horizontal and sparse."
+            }
+        },
+        "question_type": "Object Details",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: What is the effect of the consistent pattern on the fabric's appearance? \nA. It gives the fabric a multicolored look.\nB. It creates a uniform appearance.\nC. It makes the fabric look stretched.\nD. It causes the fabric to appear translucent.\n",
+            "options": {
+                "A": "It gives the fabric a multicolored look.",
+                "B": "It creates a uniform appearance.",
+                "C": "It makes the fabric look stretched.",
+                "D": "It causes the fabric to appear translucent."
+            }
+        },
+        "question_type": "Object Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Scratch\nB. Discoloration\nC. Crack\nD. Missing component\n",
+            "options": {
+                "A": "Scratch",
+                "B": "Discoloration",
+                "C": "Crack",
+                "D": "Missing component"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. On the right side of the PCB\nB. At the bottom of the PCB\nC. On the left side of the PCB\nD. At the center of the PCB near the top edge\n",
+            "options": {
+                "A": "On the right side of the PCB",
+                "B": "At the bottom of the PCB",
+                "C": "On the left side of the PCB",
+                "D": "At the center of the PCB near the top edge"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Rectangular shape\nB. Round spot\nC. Irregular pattern\nD. Linear marking\n",
+            "options": {
+                "A": "Rectangular shape",
+                "B": "Round spot",
+                "C": "Irregular pattern",
+                "D": "Linear marking"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Disrupts the circuit\nB. Exposes the underlying PCB material\nC. Causes the sensor to malfunction\nD. Reduces the sensor's range\n",
+            "options": {
+                "A": "Disrupts the circuit",
+                "B": "Exposes the underlying PCB material",
+                "C": "Causes the sensor to malfunction",
+                "D": "Reduces the sensor's range"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Discoloration\nB. Dimensional issue\nC. Physical defect\nD. Logical anomaly\n",
+            "options": {
+                "A": "Discoloration",
+                "B": "Dimensional issue",
+                "C": "Physical defect",
+                "D": "Logical anomaly"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "D",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Bottom right region\nB. Top right region\nC. Top left corner\nD. Bottom left corner\n",
+            "options": {
+                "A": "Bottom right region",
+                "B": "Top right region",
+                "C": "Top left corner",
+                "D": "Bottom left corner"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Presence of an extra item\nB. Absence of an expected item\nC. Misalignment of components\nD. Discoloration of material\n",
+            "options": {
+                "A": "Presence of an extra item",
+                "B": "Absence of an expected item",
+                "C": "Misalignment of components",
+                "D": "Discoloration of material"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Aesthetic impairment\nB. Reduced functionality\nC. Decreased durability\nD. Increased weight\n",
+            "options": {
+                "A": "Aesthetic impairment",
+                "B": "Reduced functionality",
+                "C": "Decreased durability",
+                "D": "Increased weight"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: What kind of product is in the image? \nA. Woven fabric.\nB. Ceramic tile.\nC. Plastic sheet.\nD. Wooden plank.\n",
+            "options": {
+                "A": "Woven fabric.",
+                "B": "Ceramic tile.",
+                "C": "Plastic sheet.",
+                "D": "Wooden plank."
+            }
+        },
+        "question_type": "Object Classification",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: Where is the fabric likely located? \nA. In an art gallery.\nB. In a clothing store.\nC. In an office setting.\nD. At a construction site.\n",
+            "options": {
+                "A": "In an art gallery.",
+                "B": "In a clothing store.",
+                "C": "In an office setting.",
+                "D": "At a construction site."
+            }
+        },
+        "question_type": "Object Structure",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: What is the appearance of the fabric\u2019s weave pattern? \nA. Vertical and irregular.\nB. Haphazard and loose.\nC. Diagonal and consistent.\nD. Horizontal and sparse.\n",
+            "options": {
+                "A": "Vertical and irregular.",
+                "B": "Haphazard and loose.",
+                "C": "Diagonal and consistent.",
+                "D": "Horizontal and sparse."
+            }
+        },
+        "question_type": "Object Details",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: What is the effect of the consistent pattern on the fabric's appearance? \nA. It gives the fabric a multicolored look.\nB. It creates a uniform appearance.\nC. It makes the fabric look stretched.\nD. It causes the fabric to appear translucent.\n",
+            "options": {
+                "A": "It gives the fabric a multicolored look.",
+                "B": "It creates a uniform appearance.",
+                "C": "It makes the fabric look stretched.",
+                "D": "It causes the fabric to appear translucent."
+            }
+        },
+        "question_type": "Object Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Scratch\nB. Discoloration\nC. Crack\nD. Missing component\n",
+            "options": {
+                "A": "Scratch",
+                "B": "Discoloration",
+                "C": "Crack",
+                "D": "Missing component"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. On the right side of the PCB\nB. At the bottom of the PCB\nC. On the left side of the PCB\nD. At the center of the PCB near the top edge\n",
+            "options": {
+                "A": "On the right side of the PCB",
+                "B": "At the bottom of the PCB",
+                "C": "On the left side of the PCB",
+                "D": "At the center of the PCB near the top edge"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Rectangular shape\nB. Round spot\nC. Irregular pattern\nD. Linear marking\n",
+            "options": {
+                "A": "Rectangular shape",
+                "B": "Round spot",
+                "C": "Irregular pattern",
+                "D": "Linear marking"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Disrupts the circuit\nB. Exposes the underlying PCB material\nC. Causes the sensor to malfunction\nD. Reduces the sensor's range\n",
+            "options": {
+                "A": "Disrupts the circuit",
+                "B": "Exposes the underlying PCB material",
+                "C": "Causes the sensor to malfunction",
+                "D": "Reduces the sensor's range"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Discoloration\nB. Dimensional issue\nC. Physical defect\nD. Logical anomaly\n",
+            "options": {
+                "A": "Discoloration",
+                "B": "Dimensional issue",
+                "C": "Physical defect",
+                "D": "Logical anomaly"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "D",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Bottom right region\nB. Top right region\nC. Top left corner\nD. Bottom left corner\n",
+            "options": {
+                "A": "Bottom right region",
+                "B": "Top right region",
+                "C": "Top left corner",
+                "D": "Bottom left corner"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Presence of an extra item\nB. Absence of an expected item\nC. Misalignment of components\nD. Discoloration of material\n",
+            "options": {
+                "A": "Presence of an extra item",
+                "B": "Absence of an expected item",
+                "C": "Misalignment of components",
+                "D": "Discoloration of material"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Aesthetic impairment\nB. Reduced functionality\nC. Decreased durability\nD. Increased weight\n",
+            "options": {
+                "A": "Aesthetic impairment",
+                "B": "Reduced functionality",
+                "C": "Decreased durability",
+                "D": "Increased weight"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: What kind of product is in the image? \nA. Woven fabric.\nB. Ceramic tile.\nC. Plastic sheet.\nD. Wooden plank.\n",
+            "options": {
+                "A": "Woven fabric.",
+                "B": "Ceramic tile.",
+                "C": "Plastic sheet.",
+                "D": "Wooden plank."
+            }
+        },
+        "question_type": "Object Classification",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: Where is the fabric likely located? \nA. In an art gallery.\nB. In a clothing store.\nC. In an office setting.\nD. At a construction site.\n",
+            "options": {
+                "A": "In an art gallery.",
+                "B": "In a clothing store.",
+                "C": "In an office setting.",
+                "D": "At a construction site."
+            }
+        },
+        "question_type": "Object Structure",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: What is the appearance of the fabric\u2019s weave pattern? \nA. Vertical and irregular.\nB. Haphazard and loose.\nC. Diagonal and consistent.\nD. Horizontal and sparse.\n",
+            "options": {
+                "A": "Vertical and irregular.",
+                "B": "Haphazard and loose.",
+                "C": "Diagonal and consistent.",
+                "D": "Horizontal and sparse."
+            }
+        },
+        "question_type": "Object Details",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/carpet/image/good/008.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: What is the effect of the consistent pattern on the fabric's appearance? \nA. It gives the fabric a multicolored look.\nB. It creates a uniform appearance.\nC. It makes the fabric look stretched.\nD. It causes the fabric to appear translucent.\n",
+            "options": {
+                "A": "It gives the fabric a multicolored look.",
+                "B": "It creates a uniform appearance.",
+                "C": "It makes the fabric look stretched.",
+                "D": "It causes the fabric to appear translucent."
+            }
+        },
+        "question_type": "Object Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Scratch\nB. Discoloration\nC. Crack\nD. Missing component\n",
+            "options": {
+                "A": "Scratch",
+                "B": "Discoloration",
+                "C": "Crack",
+                "D": "Missing component"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. On the right side of the PCB\nB. At the bottom of the PCB\nC. On the left side of the PCB\nD. At the center of the PCB near the top edge\n",
+            "options": {
+                "A": "On the right side of the PCB",
+                "B": "At the bottom of the PCB",
+                "C": "On the left side of the PCB",
+                "D": "At the center of the PCB near the top edge"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Rectangular shape\nB. Round spot\nC. Irregular pattern\nD. Linear marking\n",
+            "options": {
+                "A": "Rectangular shape",
+                "B": "Round spot",
+                "C": "Irregular pattern",
+                "D": "Linear marking"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pcb1/test/bad/040.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Disrupts the circuit\nB. Exposes the underlying PCB material\nC. Causes the sensor to malfunction\nD. Reduces the sensor's range\n",
+            "options": {
+                "A": "Disrupts the circuit",
+                "B": "Exposes the underlying PCB material",
+                "C": "Causes the sensor to malfunction",
+                "D": "Reduces the sensor's range"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "C"
+    }
+]

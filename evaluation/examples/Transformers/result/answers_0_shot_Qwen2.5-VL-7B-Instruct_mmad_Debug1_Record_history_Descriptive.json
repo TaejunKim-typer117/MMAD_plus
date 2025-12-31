@@ -1,0 +1,158 @@
+[
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Discoloration\nB. Dimensional issue\nC. Physical defect\nD. Logical anomaly\n",
+            "options": {
+                "A": "Discoloration",
+                "B": "Dimensional issue",
+                "C": "Physical defect",
+                "D": "Logical anomaly"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "D",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Bottom right region\nB. Top right region\nC. Top left corner\nD. Bottom left corner\n",
+            "options": {
+                "A": "Bottom right region",
+                "B": "Top right region",
+                "C": "Top left corner",
+                "D": "Bottom left corner"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Presence of an extra item\nB. Absence of an expected item\nC. Misalignment of components\nD. Discoloration of material\n",
+            "options": {
+                "A": "Presence of an extra item",
+                "B": "Absence of an expected item",
+                "C": "Misalignment of components",
+                "D": "Discoloration of material"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Aesthetic impairment\nB. Reduced functionality\nC. Decreased durability\nD. Increased weight\n",
+            "options": {
+                "A": "Aesthetic impairment",
+                "B": "Reduced functionality",
+                "C": "Decreased durability",
+                "D": "Increased weight"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Discoloration\nB. Dimensional issue\nC. Physical defect\nD. Logical anomaly\n",
+            "options": {
+                "A": "Discoloration",
+                "B": "Dimensional issue",
+                "C": "Physical defect",
+                "D": "Logical anomaly"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "D",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Bottom right region\nB. Top right region\nC. Top left corner\nD. Bottom left corner\n",
+            "options": {
+                "A": "Bottom right region",
+                "B": "Top right region",
+                "C": "Top left corner",
+                "D": "Bottom left corner"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Presence of an extra item\nB. Absence of an expected item\nC. Misalignment of components\nD. Discoloration of material\n",
+            "options": {
+                "A": "Presence of an extra item",
+                "B": "Absence of an expected item",
+                "C": "Misalignment of components",
+                "D": "Discoloration of material"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/breakfast_box/test/logical_anomalies/031.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Aesthetic impairment\nB. Reduced functionality\nC. Decreased durability\nD. Increased weight\n",
+            "options": {
+                "A": "Aesthetic impairment",
+                "B": "Reduced functionality",
+                "C": "Decreased durability",
+                "D": "Increased weight"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "A"
+    }
+]

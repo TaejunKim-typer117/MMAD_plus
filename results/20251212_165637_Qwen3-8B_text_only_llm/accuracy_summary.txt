@@ -1,0 +1,12 @@
+=== Final Results ===
+Anomaly Detection: 60.77% (5042/8297)
+Defect Analysis: 76.81% (3673/4782)
+Defect Classification: 30.72% (1440/4688)
+Defect Description: 55.29% (2604/4710)
+Defect Localization: 36.88% (1799/4878)
+Object Analysis: 62.58% (1930/3084)
+Object Classification: 39.78% (1255/3155)
+Object Details: 50.69% (1533/3024)
+Object Structure: 58.06% (1772/3052)
+
+Overall: 53.06% (21048/39670)

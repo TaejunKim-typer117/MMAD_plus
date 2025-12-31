@@ -1,0 +1,18 @@
+=== Final Results ===
+Provider: vertex
+Model: gemini-2.5-flash
+Total Input Tokens: 8,301,681
+Total Output Tokens: 108,956
+Estimated Cost: $1.3106
+
+Anomaly Detection: 60.76% (5041/8297)
+Defect Analysis: 79.86% (3819/4782)
+Defect Classification: 30.57% (1433/4688)
+Defect Description: 66.79% (3146/4710)
+Defect Localization: 48.20% (2351/4878)
+Object Analysis: 64.33% (1984/3084)
+Object Classification: 47.23% (1490/3155)
+Object Details: 54.50% (1648/3024)
+Object Structure: 58.98% (1800/3052)
+
+Overall: 57.25% (22712/39670)

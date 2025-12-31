@@ -1,0 +1,15 @@
+{
+  "total": 1509,
+  "subcategories": {
+    "3-1_A_option_replaced_to_IMC": {
+      "description": "A 선택 옵션이 IMC로 대체됨",
+      "count": 818,
+      "pct_of_category": 54.21
+    },
+    "3-2_A_option_not_replaced": {
+      "description": "A 선택 옵션이 유지됨",
+      "count": 691,
+      "pct_of_category": 45.79
+    }
+  }
+}

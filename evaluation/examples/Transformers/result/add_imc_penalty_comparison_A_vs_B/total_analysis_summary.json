@@ -1,0 +1,62 @@
+{
+  "description": "A(원본) vs B(Add IMC Penalty) 전체 비교 분석",
+  "grand_total": 21362,
+  "categories": {
+    "1_both_correct": {
+      "description": "A 정답 & B 정답",
+      "count": 10419,
+      "pct_of_total": 48.77,
+      "subcategories": null
+    },
+    "2_only_A_correct": {
+      "description": "A 정답 & B 오답",
+      "count": 3596,
+      "pct_of_total": 16.83,
+      "subcategories": {
+        "2-1_B_select_IMC": {
+          "description": "B에서 IMC 선택하여 틀림",
+          "count": 2829,
+          "pct_of_category": 78.67,
+          "pct_of_total": 13.24
+        },
+        "2-2_B_select_other": {
+          "description": "B에서 IMC 이외 옵션 선택하여 틀림",
+          "count": 767,
+          "pct_of_category": 21.33,
+          "pct_of_total": 3.59
+        }
+      }
+    },
+    "3_only_B_correct": {
+      "description": "A 오답 & B 정답",
+      "count": 487,
+      "pct_of_total": 2.28,
+      "subcategories": null
+    },
+    "4_both_wrong": {
+      "description": "A 오답 & B 오답",
+      "count": 6860,
+      "pct_of_total": 32.11,
+      "subcategories": {
+        "4-1_B_select_IMC": {
+          "description": "B에서 IMC 선택하여 틀림",
+          "count": 3117,
+          "pct_of_category": 45.44,
+          "pct_of_total": 14.59
+        },
+        "4-2_B_same_as_A": {
+          "description": "B에서 A와 동일한 옵션 선택하여 틀림",
+          "count": 1080,
+          "pct_of_category": 15.74,
+          "pct_of_total": 5.06
+        },
+        "4-3_B_diff_from_A_not_IMC": {
+          "description": "B에서 A와 다른 옵션 선택하여 틀림 (IMC 아님)",
+          "count": 2663,
+          "pct_of_category": 38.82,
+          "pct_of_total": 12.47
+        }
+      }
+    }
+  }
+}

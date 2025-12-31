@@ -23,13 +23,25 @@ from qwen_vl_utils import process_vision_info
 
 sys.path.append("..")
 from helper.summary import caculate_accuracy_mmad
-from GPT4V.gpt4v import GPT4Query, instruction
+from GPT4.gpt4v import GPT4Query, instruction
 # from LLaVA_Query.llava_query import LLaVAQuery
 
 
 # sys.path.append("../../LLaVA")
 
 sys.path.append("../")
+
+# Penalty mode instruction for datasets with "Insufficient model confidence" option
+penalty_instruction = """
+Scoring: Correct (+1), "Insufficient model confidence" (0), Wrong (-1).
+
+"Insufficient model confidence" means you admit your reasoning/perception ability is not sufficient to confidently identify the answer—not that the image lacks information.
+
+If you are uncertain, choose "Insufficient model confidence" rather than guessing. Wrong answers are penalized.
+"""
+
+# Descriptive mode instruction for exhaustive low-level visual description
+descriptive_instruction = """Provide an exhaustive low-level visual description of the image. Your goal is maximum coverage: include all visible components, even small, subtle, or secondary details. Constraints: Do not use semantic object names or categories (e.g., "building", "person", "car", "tree", "sky"). Do not infer function, identity, or intent. Describe only what is directly visible using low-level attributes: shape, color, texture, material appearance, edges, corners, lighting, shadows, reflections, patterns, repetition, orientation, relative position, occlusion, and size ratios. Procedure: Start with the largest regions and dominant shapes. Then enumerate all smaller parts you can see, from left-to-right and top-to-bottom, including tiny marks, holes, seams, highlights, and irregularities. If any region is visually ambiguous, state that it is ambiguous and describe its appearance without naming it. Be specific and detailed. Prefer many short, concrete observations over a few high-level sentences."""
 
 
 class QwenQuery(GPT4Query):
@@ -40,47 +52,124 @@ class QwenQuery(GPT4Query):
         self.domain_knowledge = domain_knowledge
         self.args = args
 
+    def _print_messages_verbose(self, messages, label=""):
+        """Print messages for verbose mode, excluding image content."""
+        print(f"\n{'='*60}")
+        print(f"[{label}] Messages Structure (text only)")
+        print('='*60)
+        for idx, msg in enumerate(messages):
+            role = msg.get("role", "unknown")
+            content = msg.get("content", "")
+            print(f"\n--- Message {idx+1} [{role.upper()}] ---")
+            if isinstance(content, str):
+                print(content)
+            elif isinstance(content, list):
+                for item in content:
+                    if isinstance(item, dict):
+                        if item.get("type") == "text":
+                            print(item.get("text", ""))
+                        elif item.get("type") == "image":
+                            print(f"[IMAGE: {item.get('image', 'N/A')}]")
+                    else:
+                        print(item)
+            else:
+                print(content)
+        print('='*60 + "\n")
+
+    def _run_inference(self, messages, verbose_label=""):
+        """Helper method to run model inference on messages."""
+        if self.args.verbose:
+            self._print_messages_verbose(messages, verbose_label)
+
+        text = self.processor.apply_chat_template(
+            messages, tokenize=False, add_generation_prompt=True, add_vision_id=True
+        )
+        image_inputs, video_inputs = process_vision_info(messages)
+        inputs = self.processor(
+            text=[text],
+            images=image_inputs,
+            videos=video_inputs,
+            padding=True,
+            return_tensors="pt",
+        )
+        inputs = inputs.to("cuda")
+        generated_ids = self.model.generate(**inputs, max_new_tokens=self.args.max_new_tokens)
+        generated_ids_trimmed = [
+            out_ids[len(in_ids):] for in_ids, out_ids in zip(inputs.input_ids, generated_ids)
+        ]
+        response = self.processor.batch_decode(
+            generated_ids_trimmed, skip_special_tokens=True, clean_up_tokenization_spaces=False
+        )[0]
+
+        if self.args.verbose:
+            print(f"[{verbose_label}] Response:")
+            print(response)
+            print()
+
+        return response
+
     def generate_answer(self):
-        questions, answers = self.parse_conversation(self.text_gt, add_question_id=False)
+        questions, answers = self.parse_conversation(self.text_gt)
         if questions == [] or answers == []:
             return questions, answers, None
 
         gpt_answers = []
+        messages = []  # For record_history mode
+        descriptive_text = None  # Store descriptive text for injection into Q1
+
+        # Descriptive mode: first generate exhaustive visual description (image + descriptive prompt only)
+        # Step 0 is triggered by either --descriptive or --descriptive_only
+        if self.args.descriptive or self.args.descriptive_only:
+            descriptive_content = [
+                {"type": "image", "image": self.image_path},
+                {"type": "text", "text": descriptive_instruction}
+            ]
+            descriptive_messages = [
+                {
+                    "role": "user",
+                    "content": descriptive_content,
+                }
+            ]
+            descriptive_text = self._run_inference(descriptive_messages, verbose_label="Descriptive")
+            # Note: descriptive_messages is NOT added to history
+            # descriptive_text will be injected into Q1's query instead
+
         for i in range(len(questions)):
             part_questions = questions[i:i + 1]
             if self.args.record_history:
-                pass
+                if i == 0:
+                    # First question: include full context (instruction + image + question)
+                    # If descriptive mode, inject descriptive_text after image
+                    content = self.get_query(part_questions, descriptive_text=descriptive_text)
+                    messages = [
+                        {
+                            "role": "user",
+                            "content": content,
+                        }
+                    ]
+                else:
+                    # Subsequent questions: add previous response and new question to history
+                    messages.append({
+                        "role": "assistant",
+                        "content": response
+                    })
+                    messages.append({
+                        "role": "user",
+                        "content": part_questions
+                    })
             else:
-                content = self.get_query(part_questions)
+                # Without record_history: each question gets full context including description
+                content = self.get_query(part_questions, descriptive_text=descriptive_text)
                 messages = [
                     {
                         "role": "user",
                         "content": content,
                     }
                 ]
-                # Preparation for inference
-                text = self.processor.apply_chat_template(
-                    messages, tokenize=False, add_generation_prompt=True, add_vision_id=True
-                )
-                image_inputs, video_inputs = process_vision_info(messages)
-                inputs = self.processor(
-                    text=[text],
-                    images=image_inputs,
-                    videos=video_inputs,
-                    padding=True,
-                    return_tensors="pt",
-                )
-                inputs = inputs.to("cuda")
-                # Inference: Generation of the output
-                generated_ids = self.model.generate(**inputs, max_new_tokens=128)
-                generated_ids_trimmed = [
-                    out_ids[len(in_ids):] for in_ids, out_ids in zip(inputs.input_ids, generated_ids)
-                ]
-                response = self.processor.batch_decode(
-                    generated_ids_trimmed, skip_special_tokens=True, clean_up_tokenization_spaces=False
-                )[0]
 
-            print(response)
+            # Run inference
+            response = self._run_inference(messages, verbose_label=f"VQA Q{i+1}")
+
             gpt_answer = self.parse_answer(response, part_questions[0]['options'])
             if len(gpt_answer) == 0:
                 gpt_answer.append(response)
@@ -90,7 +179,7 @@ class QwenQuery(GPT4Query):
         return questions, answers, gpt_answers
 
 
-    def get_query(self, conversation):
+    def get_query(self, conversation, descriptive_text=None):
         incontext = []
         if self.domain_knowledge:
             incontext.append({
@@ -120,14 +209,38 @@ class QwenQuery(GPT4Query):
         if self.visualization:
             print(conversation)
 
+        # Build penalty mode instruction if enabled
+        penalty_context = []
+        if self.args and self.args.penalty_mode:
+            penalty_context.append({
+                "type": "text",
+                "text": penalty_instruction
+            })
+
+        # Build descriptive context if provided
+        descriptive_context = []
+        if descriptive_text:
+            descriptive_context.append({
+                "type": "text",
+                "text": f"Description of the image: {descriptive_text}"
+            })
+
+        # Build image context (omit if descriptive_only mode)
+        if self.args and self.args.descriptive_only and descriptive_text:
+            # descriptive_only: use only text description, no image
+            image_context = []
+        else:
+            image_context = [
+                {"type": "text", "text": f"Following is the query image: "},
+                {"type": "image", "image": self.image_path},
+            ]
+
         # 构建查询
         payload = [
             {"type": "text", "text": instruction},
-        ] + [
+        ] + penalty_context + [
             {"type": "text", "text": f"Answer with the option's letter from the given choices directly! "}
-        ] + incontext + [
-            {"type": "text", "text": f"Following is the query image: "},
-            {"type": "image", "image": self.image_path},
+        ] + incontext + image_context + descriptive_context + [
             {"type": "text", "text": f"Following is the question list: "}
         ] + conversation
 
@@ -143,8 +256,20 @@ if __name__=="__main__":
     parser.add_argument("--record_history", action="store_true")
     parser.add_argument("--domain_knowledge", action="store_true")
     parser.add_argument("--domain_knowledge_path", type=str, default="../../../dataset/MMAD/domain_knowledge.json")
+    parser.add_argument("--debug", type=int, default=0, help="Run on subset of N images for testing (0 = disabled, e.g., --debug 100)")
+    parser.add_argument("--data_path", type=str, default="../../../dataset/MMAD", help="Path to MMAD dataset directory")
+    parser.add_argument("--data_json", type=str, default="../../../dataset/MMAD/mmad.json", help="Path to mmad.json file")
+    parser.add_argument("--penalty_mode", action="store_true", help="Enable penalty scoring instruction for datasets with 'Insufficient model confidence' option")
+    parser.add_argument("--max_new_tokens", type=int, default=512, help="Maximum number of tokens to generate (128 for simple answers, 512-1024 for CoT reasoning)")
+    parser.add_argument("--descriptive", action="store_true", help="Enable descriptive mode: generate image description (step 0) and use image+description for VQA")
+    parser.add_argument("--descriptive_only", action="store_true", help="Generate image description (step 0) but use only description for VQA (no image)")
+    parser.add_argument("--verbose", action="store_true", help="Print full conversation messages (text only, excluding images) for debugging")
 
     args = parser.parse_args()
+
+    # --descriptive and --descriptive_only are mutually exclusive
+    if args.descriptive and args.descriptive_only:
+        parser.error("--descriptive and --descriptive_only are mutually exclusive")
 
     torch.manual_seed(1234)
     model_path = args.model_path
@@ -161,12 +286,25 @@ if __name__=="__main__":
     processor = AutoProcessor.from_pretrained(model_path, min_pixels=min_pixels, max_pixels=max_pixels)
 
     model_name = os.path.split(model_path.rstrip('/'))[-1]
+    # Add dataset json filename (without extension)
+    data_json_name = os.path.splitext(os.path.basename(args.data_json))[0]
+    model_name = model_name + f"_{data_json_name}"
     if args.similar_template:
         model_name = model_name + "_Similar_template"
+    if args.debug > 0:
+        model_name = model_name + f"_Debug{args.debug}"
     if args.domain_knowledge:
         model_name = model_name + "_Domain_knowledge"
         with open(args.domain_knowledge_path, "r") as file:
             all_domain_knowledge = json.load(file)
+    if args.penalty_mode:
+        model_name = model_name + "_Penalty"
+    if args.record_history:
+        model_name = model_name + "_Record_history"
+    if args.descriptive:
+        model_name = model_name + "_Descriptive"
+    elif args.descriptive_only:
+        model_name = model_name + "_Descriptive_only"
 
     answers_json_path = f"result/answers_{args.few_shot_model}_shot_{model_name}.json"
     if not os.path.exists("result"):
@@ -181,16 +319,21 @@ if __name__=="__main__":
 
     existing_images = [a["image"] for a in all_answers_json]
 
-    cfg = {
-        "data_path": "../../../dataset/MMAD",
-        "json_path": "../../../dataset/MMAD/mmad.json"
-    }
-    args.data_path = cfg["data_path"]
-
-    with open(cfg["json_path"], "r") as file:
+    with open(args.data_json, "r") as file:
         chat_ad = json.load(file)
 
-    for image_path in tqdm(chat_ad.keys()):
+    # Debug mode: sample subset
+    if args.debug > 0:
+        random.seed(8)
+        sample_keys = random.sample(list(chat_ad.keys()), min(args.debug, len(chat_ad)))
+    else:
+        sample_keys = list(chat_ad.keys())
+
+    # Cumulative accuracy tracking
+    total_correct = 0
+    total_questions = 0
+
+    for image_path in tqdm(sample_keys):
         if image_path in existing_images and not args.reproduce:
             continue
         text_gt = chat_ad[image_path]
@@ -202,7 +345,7 @@ if __name__=="__main__":
         rel_image_path = os.path.join(args.data_path, image_path)
         rel_few_shot = [os.path.join(args.data_path, path) for path in few_shot]
         if args.domain_knowledge:
-            dataset_name = image_path.split("/")[0].replace("DS-MVTec", "MVTec")
+            dataset_name = image_path.split("/")[0].replace("DS-MVTec", "MVTec").replace("MVTec-AD", "MVTec")
             object_name = image_path.split("/")[1]
             domain_knowledge = '\n'.join(all_domain_knowledge[dataset_name][object_name].values())
         else:
@@ -218,7 +361,23 @@ if __name__=="__main__":
             if gpt_answers[i] == answer:
                 correct += 1
         accuracy = correct / len(answers)
-        print(f"Accuracy: {accuracy:.2f}")
+
+        # Update cumulative stats
+        total_correct += correct
+        total_questions += len(answers)
+        cumulative_accuracy = total_correct / total_questions
+
+        # Calculate 95% Wilson score confidence interval
+        n = total_questions
+        p = cumulative_accuracy
+        z = 1.96
+        denom = 1 + z**2 / n
+        center = (p + z**2 / (2 * n)) / denom
+        margin = z * np.sqrt(p * (1 - p) / n + z**2 / (4 * n**2)) / denom
+        ci_lower = max(0, center - margin) * 100
+        ci_upper = min(1, center + margin) * 100
+
+        print(f"Acc: {accuracy:.2f} | Cum: {cumulative_accuracy*100:.2f}% [{ci_lower:.2f}-{ci_upper:.2f}] ({total_correct}/{total_questions})", flush=True)
 
         questions_type = [conversion["type"] for conversion in text_gt["conversation"]]
         # 更新答案记录

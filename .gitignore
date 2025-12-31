@@ -5,4 +5,9 @@ dataset/MMAD/metadata.csv
 index.html
 script.js
 styles.css
+dataset/
 
+# Service account credentials (NEVER commit these!)
+**/service_account.json
+**/*_credentials.json
+**/*.pem

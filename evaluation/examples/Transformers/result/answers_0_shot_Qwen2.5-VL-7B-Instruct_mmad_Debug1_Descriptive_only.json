@@ -1,0 +1,80 @@
+[
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Packaging issue\nB. Labeling error\nC. Logical anomaly\nD. Physical defect\n",
+            "options": {
+                "A": "Packaging issue",
+                "B": "Labeling error",
+                "C": "Logical anomaly",
+                "D": "Physical defect"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "C",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. On the cap\nB. On the label\nC. In the juice\nD. On the bottle\n",
+            "options": {
+                "A": "On the cap",
+                "B": "On the label",
+                "C": "In the juice",
+                "D": "On the bottle"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Incorrect juice color\nB. Broken seal\nC. Mismatched fruit illustration\nD. Blurry label\n",
+            "options": {
+                "A": "Incorrect juice color",
+                "B": "Broken seal",
+                "C": "Mismatched fruit illustration",
+                "D": "Blurry label"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "C",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Confusion for consumers\nB. Reduced shelf life\nC. Inability to identify the juice flavor\nD. Leakage of the juice\n",
+            "options": {
+                "A": "Confusion for consumers",
+                "B": "Reduced shelf life",
+                "C": "Inability to identify the juice flavor",
+                "D": "Leakage of the juice"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    }
+]

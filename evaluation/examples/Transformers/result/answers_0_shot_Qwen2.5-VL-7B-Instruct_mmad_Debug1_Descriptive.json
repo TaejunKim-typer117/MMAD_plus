@@ -1,0 +1,626 @@
+[
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Packaging issue\nB. Labeling error\nC. Logical anomaly\nD. Physical defect\n",
+            "options": {
+                "A": "Packaging issue",
+                "B": "Labeling error",
+                "C": "Logical anomaly",
+                "D": "Physical defect"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "C",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. On the cap\nB. On the label\nC. In the juice\nD. On the bottle\n",
+            "options": {
+                "A": "On the cap",
+                "B": "On the label",
+                "C": "In the juice",
+                "D": "On the bottle"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Incorrect juice color\nB. Broken seal\nC. Mismatched fruit illustration\nD. Blurry label\n",
+            "options": {
+                "A": "Incorrect juice color",
+                "B": "Broken seal",
+                "C": "Mismatched fruit illustration",
+                "D": "Blurry label"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "C",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "MVTec-LOCO/juice_bottle/test/logical_anomalies/141.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Confusion for consumers\nB. Reduced shelf life\nC. Inability to identify the juice flavor\nD. Leakage of the juice\n",
+            "options": {
+                "A": "Confusion for consumers",
+                "B": "Reduced shelf life",
+                "C": "Inability to identify the juice flavor",
+                "D": "Leakage of the juice"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "DS-MVTec/pill/image/contamination/000.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. No.\nB. Yes.\n",
+            "options": {
+                "A": "No.",
+                "B": "Yes."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "DS-MVTec/pill/image/contamination/000.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Scratching.\nB. Misshaping.\nC. Cracking.\nD. Contamination.\n",
+            "options": {
+                "A": "Scratching.",
+                "B": "Misshaping.",
+                "C": "Cracking.",
+                "D": "Contamination."
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "DS-MVTec/pill/image/contamination/000.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Center left.\nB. Top left.\nC. Center right.\nD. Bottom left.\n",
+            "options": {
+                "A": "Center left.",
+                "B": "Top left.",
+                "C": "Center right.",
+                "D": "Bottom left."
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/pill/image/contamination/000.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. A raised bump.\nB. An irregular, discolored patch.\nC. A clear hole.\nD. A smooth indentation.\n",
+            "options": {
+                "A": "A raised bump.",
+                "B": "An irregular, discolored patch.",
+                "C": "A clear hole.",
+                "D": "A smooth indentation."
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "B",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/pill/image/contamination/000.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. It affects the uniformity of the speckled pattern.\nB. It changes the size of the pill.\nC. It has no effect on the pill.\nD. It improves the aesthetics of the pill.\n",
+            "options": {
+                "A": "It affects the uniformity of the speckled pattern.",
+                "B": "It changes the size of the pill.",
+                "C": "It has no effect on the pill.",
+                "D": "It improves the aesthetics of the pill."
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/369.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. No.\nB. Yes.\n",
+            "options": {
+                "A": "No.",
+                "B": "Yes."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/369.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: What kind of product is in the image? \nA. Bar of soap\nB. Candle\nC. Lotion bar\nD. Piece of chalk\n",
+            "options": {
+                "A": "Bar of soap",
+                "B": "Candle",
+                "C": "Lotion bar",
+                "D": "Piece of chalk"
+            }
+        },
+        "question_type": "Object Classification",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/369.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: What are the subcomponents or elements of the object? \nA. Rounded edges and smooth surface\nB. Rectangular shape and textured background\nC. Indentations and variations in texture\nD. All of the above\n",
+            "options": {
+                "A": "Rounded edges and smooth surface",
+                "B": "Rectangular shape and textured background",
+                "C": "Indentations and variations in texture",
+                "D": "All of the above"
+            }
+        },
+        "question_type": "Object Structure",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/369.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: What is the relative position or characteristic of the subcomponent with the variations in texture? \nA. The variations are on the top surface of the soap.\nB. The variations are on the sides of the soap.\nC. The variations are distributed throughout the soap.\nD. The variations are only visible on the bottom of the soap.\n",
+            "options": {
+                "A": "The variations are on the top surface of the soap.",
+                "B": "The variations are on the sides of the soap.",
+                "C": "The variations are distributed throughout the soap.",
+                "D": "The variations are only visible on the bottom of the soap."
+            }
+        },
+        "question_type": "Object Details",
+        "correct_answer": "C",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/369.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: What is the effect or purpose of the minor variations in texture on the soap's surface? \nA. They improve the soap's functionality.\nB. They indicate the soap is defective.\nC. They enhance the soap's appearance.\nD. They are a result of the manufacturing process.\n",
+            "options": {
+                "A": "They improve the soap's functionality.",
+                "B": "They indicate the soap is defective.",
+                "C": "They enhance the soap's appearance.",
+                "D": "They are a result of the manufacturing process."
+            }
+        },
+        "question_type": "Object Analysis",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/012.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/012.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: What kind of product is in the image? \nA. Shampoo\nB. Candle\nC. Soap\nD. Lotion\n",
+            "options": {
+                "A": "Shampoo",
+                "B": "Candle",
+                "C": "Soap",
+                "D": "Lotion"
+            }
+        },
+        "question_type": "Object Classification",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/012.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: What is the shape of the object? \nA. Circular\nB. Rectangular\nC. Oval\nD. Triangular\n",
+            "options": {
+                "A": "Circular",
+                "B": "Rectangular",
+                "C": "Oval",
+                "D": "Triangular"
+            }
+        },
+        "question_type": "Object Structure",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/012.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: What is the color of the object? \nA. Light cream\nB. Black\nC. Blue\nD. White\n",
+            "options": {
+                "A": "Light cream",
+                "B": "Black",
+                "C": "Blue",
+                "D": "White"
+            }
+        },
+        "question_type": "Object Details",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/chewinggum/test/good/012.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: What is the surface texture of the object? \nA. Smooth\nB. Bumpy\nC. Rough\nD. Cracked\n",
+            "options": {
+                "A": "Smooth",
+                "B": "Bumpy",
+                "C": "Rough",
+                "D": "Cracked"
+            }
+        },
+        "question_type": "Object Analysis",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/macaroni1/test/good/0215.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the objects? \nA. No.\nB. Yes.\n",
+            "options": {
+                "A": "No.",
+                "B": "Yes."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/macaroni1/test/good/0215.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: What kind of product is in the image? \nA. Fruit slices\nB. Plastic toys\nC. Pasta shells\nD. Ceramic tiles\n",
+            "options": {
+                "A": "Fruit slices",
+                "B": "Plastic toys",
+                "C": "Pasta shells",
+                "D": "Ceramic tiles"
+            }
+        },
+        "question_type": "Object Classification",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "VisA/macaroni1/test/good/0215.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: How are the objects arranged in the image? \nA. Placed in a circle\nB. Randomly scattered\nC. Arranged in two rows of three\nD. Stacked in a pile\n",
+            "options": {
+                "A": "Placed in a circle",
+                "B": "Randomly scattered",
+                "C": "Arranged in two rows of three",
+                "D": "Stacked in a pile"
+            }
+        },
+        "question_type": "Object Structure",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "VisA/macaroni1/test/good/0215.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: What is the texture of the objects? \nA. Rough\nB. Glossy\nC. Ridged\nD. Smooth\n",
+            "options": {
+                "A": "Rough",
+                "B": "Glossy",
+                "C": "Ridged",
+                "D": "Smooth"
+            }
+        },
+        "question_type": "Object Details",
+        "correct_answer": "C",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/macaroni1/test/good/0215.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: What is the purpose or use of these objects? \nA. Decorative elements\nB. Food ingredients\nC. Toys for children\nD. Building materials\n",
+            "options": {
+                "A": "Decorative elements",
+                "B": "Food ingredients",
+                "C": "Toys for children",
+                "D": "Building materials"
+            }
+        },
+        "question_type": "Object Analysis",
+        "correct_answer": "B",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "DS-MVTec/toothbrush/image/defective/001.png",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "B"
+    },
+    {
+        "image": "DS-MVTec/toothbrush/image/defective/001.png",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Cracked handle.\nB. Discoloration.\nC. Missing bristles.\nD. Bent bristles.\n",
+            "options": {
+                "A": "Cracked handle.",
+                "B": "Discoloration.",
+                "C": "Missing bristles.",
+                "D": "Bent bristles."
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/toothbrush/image/defective/001.png",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Middle of the handle.\nB. Back of the toothbrush.\nC. Top center of the brush head.\nD. Bottom left of the brush head.\n",
+            "options": {
+                "A": "Middle of the handle.",
+                "B": "Back of the toothbrush.",
+                "C": "Top center of the brush head.",
+                "D": "Bottom left of the brush head."
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/toothbrush/image/defective/001.png",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Melted plastic on the brush surface.\nB. A crack along the handle.\nC. A small, visibly empty area on the brush head.\nD. Stains on the bristles.\n",
+            "options": {
+                "A": "Melted plastic on the brush surface.",
+                "B": "A crack along the handle.",
+                "C": "A small, visibly empty area on the brush head.",
+                "D": "Stains on the bristles."
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "DS-MVTec/toothbrush/image/defective/001.png",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Causes the toothbrush to vibrate abnormally.\nB. Makes the handle uncomfortable to hold.\nC. Changes the color of the toothbrush.\nD. Reduces the effectiveness of brushing.\n",
+            "options": {
+                "A": "Causes the toothbrush to vibrate abnormally.",
+                "B": "Makes the handle uncomfortable to hold.",
+                "C": "Changes the color of the toothbrush.",
+                "D": "Reduces the effectiveness of brushing."
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "D",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pipe_fryum/test/bad/045.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/pipe_fryum/test/bad/045.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Scratch\nB. Discoloration\nC. Hole\nD. Crack\n",
+            "options": {
+                "A": "Scratch",
+                "B": "Discoloration",
+                "C": "Hole",
+                "D": "Crack"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "VisA/pipe_fryum/test/bad/045.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. Scattered throughout\nB. In the middle\nC. At the edge\nD. At the corner\n",
+            "options": {
+                "A": "Scattered throughout",
+                "B": "In the middle",
+                "C": "At the edge",
+                "D": "At the corner"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "B",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "VisA/pipe_fryum/test/bad/045.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Faded and blended\nB. Jagged and irregular\nC. Smooth and uniform\nD. Raised and protruding\n",
+            "options": {
+                "A": "Faded and blended",
+                "B": "Jagged and irregular",
+                "C": "Smooth and uniform",
+                "D": "Raised and protruding"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "B",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/pipe_fryum/test/bad/045.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the potential effect of the defect? \nA. Reduced structural integrity\nB. Enhanced functionality\nC. Increased durability\nD. Improved aesthetics\n",
+            "options": {
+                "A": "Reduced structural integrity",
+                "B": "Enhanced functionality",
+                "C": "Increased durability",
+                "D": "Improved aesthetics"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/cashew/test/bad/097.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 1: Is there any defect in the object? \nA. Yes.\nB. No.\n",
+            "options": {
+                "A": "Yes.",
+                "B": "No."
+            }
+        },
+        "question_type": "Anomaly Detection",
+        "correct_answer": "A",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/cashew/test/bad/097.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 2: There is a defect in the object. What is the type of the defect? \nA. Cracked\nB. Discoloration\nC. Misshapen\nD. Stuck together\n",
+            "options": {
+                "A": "Cracked",
+                "B": "Discoloration",
+                "C": "Misshapen",
+                "D": "Stuck together"
+            }
+        },
+        "question_type": "Defect Classification",
+        "correct_answer": "D",
+        "gpt_answer": "A"
+    },
+    {
+        "image": "VisA/cashew/test/bad/097.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 3: There is a defect in the object. Where is the defect? \nA. On the surface\nB. At the edge\nC. Centrally located\nD. At the bottom\n",
+            "options": {
+                "A": "On the surface",
+                "B": "At the edge",
+                "C": "Centrally located",
+                "D": "At the bottom"
+            }
+        },
+        "question_type": "Defect Localization",
+        "correct_answer": "C",
+        "gpt_answer": "D"
+    },
+    {
+        "image": "VisA/cashew/test/bad/097.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 4: There is a defect in the object. What is the appearance of the defect? \nA. Uneven coloration\nB. Bumpy surface\nC. 'S' or 'double kidney' shape\nD. Rough texture\n",
+            "options": {
+                "A": "Uneven coloration",
+                "B": "Bumpy surface",
+                "C": "'S' or 'double kidney' shape",
+                "D": "Rough texture"
+            }
+        },
+        "question_type": "Defect Description",
+        "correct_answer": "C",
+        "gpt_answer": "C"
+    },
+    {
+        "image": "VisA/cashew/test/bad/097.JPG",
+        "question": {
+            "type": "text",
+            "text": "Question 5: There is a defect in the object. What is the effect of the defect? \nA. Makes the nut inedible\nB. Alters the taste of the nut\nC. Causes the nut to be unusually large\nD. Reduces the nutritional value\n",
+            "options": {
+                "A": "Makes the nut inedible",
+                "B": "Alters the taste of the nut",
+                "C": "Causes the nut to be unusually large",
+                "D": "Reduces the nutritional value"
+            }
+        },
+        "question_type": "Defect Analysis",
+        "correct_answer": "C",
+        "gpt_answer": "D"
+    }
+]

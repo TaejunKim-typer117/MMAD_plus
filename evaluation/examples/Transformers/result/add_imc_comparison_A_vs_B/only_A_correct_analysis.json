@@ -1,0 +1,15 @@
+{
+  "total": 1074,
+  "subcategories": {
+    "2-1_B_select_IMC": {
+      "description": "B에서 IMC 선택하여 틀림",
+      "count": 38,
+      "pct_of_category": 3.54
+    },
+    "2-2_B_select_other": {
+      "description": "B에서 IMC 이외 옵션 선택하여 틀림",
+      "count": 1036,
+      "pct_of_category": 96.46
+    }
+  }
+}
